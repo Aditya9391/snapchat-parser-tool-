@@ -1,1 +1,0 @@
-# snapchat-parser-tool-
