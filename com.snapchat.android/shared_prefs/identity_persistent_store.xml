@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="INSTALL_ON_DEVICE_TIMESTAMP" value="1752694066864" />
+    <boolean name="LAST_LOGGED_IN_WITH_PHONE" value="false" />
+    <set name="CONTACT_SYNC_USERNAME_SET">
+        <string>764987863</string>
+    </set>
+    <boolean name="CLEARING_PARTIAL_USER" value="false" />
+    <long name="LONG_CLIENT_ID_DEVICE_TIMESTAMP" value="1752738057809" />
+    <boolean name="HAS_VISITED_SPLASH_PAGE" value="true" />
+    <boolean name="SHOULD_SYNCH_OG_DATA" value="false" />
+    <boolean name="SHOULD_SYNC_OG_CONTACT_PERMISSION" value="false" />
+    <set name="CONTACT_SYNC_USERNAME_SET_V2">
+        <string>764987863</string>
+    </set>
+    <long name="FIRST_LOGGED_IN_ON_DEVICE_TIMESTAMP" value="1752738158155" />
+    <string name="LONG_CLIENT_ID">9e133d59-f54d-0cfc-d1cb-7056f2c29f36</string>
+    <string name="LAST_LOGGED_IN_USERNAME">b_gates20253156</string>
+</map>

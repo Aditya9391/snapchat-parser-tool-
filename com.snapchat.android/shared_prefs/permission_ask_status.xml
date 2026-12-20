@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="REG_PHONE_NUMBER" value="true" />
+    <boolean name="CAMERA_NONCRITICAL" value="true" />
+    <boolean name="REG_EMAIL" value="true" />
+    <boolean name="CAMERA_ROLL_METADATA_LOCATION" value="true" />
+    <boolean name="REG_BLITZ" value="true" />
+    <boolean name="FILTERS_LOCATION_CAROUSEL" value="true" />
+    <boolean name="CAMERA_PAGE_AFTER_CAMERA_PERMISSION_GRANTED" value="true" />
+    <boolean name="MAIN_APP_START" value="true" />
+</map>

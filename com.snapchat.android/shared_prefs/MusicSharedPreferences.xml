@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="afe3fd2b-370d-485e-9c6b-d845192f2056MusicBusinessProfileIds" />
+    <int name="afe3fd2b-370d-485e-9c6b-d845192f2056MusicUserIsBrandProfile" value="0" />
+    <int name="afe3fd2b-370d-485e-9c6b-d845192f20561" value="0" />
+    <float name="CAMERA_MUSIC_AUTOPLAY_DECAY" value="0.0" />
+</map>

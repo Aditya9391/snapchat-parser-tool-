@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="NOTIFICATION_UNP_STEPS_PERSISTENCE" value="true" />
+    <string name="DURABLE_JOB_NOTIFICATION_TYPE_DENY_LIST">typing,mischief_typing,initiate_audio,mischief_initiate_audio,initiate_video,mischief_initiate_video,abandon_audio,mischief_abandon_audio,abandon_video,mischief_abandon_video,cognac_initiate_invite,cognac_open,cognac_launch,cognac_terminate,cognac_update</string>
+    <long name="UNP_COLD_START_WINDOW_MILLIS" value="1750" />
+</map>
