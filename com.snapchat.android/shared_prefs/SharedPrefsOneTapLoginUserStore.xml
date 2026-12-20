@@ -1,6 +1,0 @@
-<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
-<map>
-    <string name="ActiveUserSession">{&quot;user_id&quot;:&quot;afe3fd2b-370d-485e-9c6b-d845192f2056&quot;,&quot;token&quot;:&quot;hCgwKCjE3NDg4ODcyMDASfvEGA6RzFySJ2ZohGxkotGmoYTjt40xqWjqvcHC3RbJop1Oj0S_9aXwk0Yq4F89wJESEJGB8jwJA8w3bhc8hhH7Kj5nchaB06udUyiuftEx394veo7ZcKlVGPOml61Kg8ZSFfppRL7wN3ivgxG6FHnRGMDiI6_CRqYe1ghW3_Q&quot;,&quot;token_expiry_millis&quot;:1768290477712}</string>
-    <boolean name="HydrateStartedFlag" value="true" />
-    <string name="OneTapLoginUsers">[{&quot;userId&quot;:&quot;afe3fd2b-370d-485e-9c6b-d845192f2056&quot;,&quot;tokenMetadata&quot;:{&quot;username&quot;:&quot;b_gates20253156&quot;,&quot;tokenExpiry&quot;:{&quot;a&quot;:0}},&quot;tokenV3&quot;:&quot;hCgwKCjE3NDg4ODcyMDASfvEGA6RzFySJ2ZohGxkotGmoYTjt40xqWjqvcHC3RbJop1Oj0S_9aXwk0Yq4F89wJESEJGB8jwJA8w3bhc8hhH7Kj5nchaB06udUyiuftEx394veo7ZcKlVGPOml61Kg8ZSFfppRL7wN3ivgxG6FHnRGMDiI6_CRqYe1ghW3_Q&quot;,&quot;tokenV3Expiry&quot;:1755345833040,&quot;optinSource&quot;:&quot;LOGIN&quot;,&quot;tenureSeconds&quot;:15356,&quot;tfaEnabled&quot;:false,&quot;passwordRequired&quot;:false,&quot;displayName&quot;:&quot;Bill Gates&quot;}]</string>
-</map>
